@@ -1,0 +1,2 @@
+Place optional bust illustrations here as <characterId>.png (for example kao.png, pang.png, lek.png).
+The game loads them from /5kings/assets/portraits/ and falls back to the generated portrait when a file is missing.
